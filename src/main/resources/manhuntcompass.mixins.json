@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.manhunt.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": ["PlayerEntityMixin", "ServerPlayerEntityMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
